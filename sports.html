@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sports | Room 109</title>
+  <meta name="claude:search" content="Sports page of the Room 109 student website. It has a football quiz, a room mini-league table, a weekly training plan, sport and science tips, and an FAQ. Dark green sports-club styling with interactive quiz buttons.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a class="logo" href="index.html">Room <b>109</b></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="members.html">Members</a></li>
+      <li><a class="active" href="sports.html">Sports</a></li>
+      <li><button id="theme-btn" title="Dark / light mode">☀️</button></li>
+    </ul>
+  </div>
+</header>
+
+<div class="hero" style="padding:60px 0 44px">
+  <div class="container">
+    <span class="badge">⚽ Match Day</span>
+    <h1>Room 109 <em>Sports</em></h1>
+    <p>Football is what brings us together. Here is our quiz, our mini league and our training plan.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container grid g2" style="align-items:start">
+    <div>
+      <h2>Football <span>Quiz</span></h2>
+      <p class="lead">5 questions. Can you beat the room?</p>
+      <div class="card quiz" id="quiz-box">Loading quiz...</div>
+    </div>
+    <div>
+      <h2>Room <span>League</span></h2>
+      <p class="lead">Our own mini-league of challenges. Sample points, update them after each round.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Player</th><th>Played</th><th>Won</th><th>Pts</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Yousef</td><td>10</td><td>6</td><td>18</td></tr>
+            <tr><td>2</td><td>Ahmed</td><td>10</td><td>4</td><td>12</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead" style="margin-top:10px;font-size:.85rem">Challenges: penalty shootout, keepy-uppies, football video games, quiz night.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--card2)">
+  <div class="container">
+    <h2>Weekly <span>Training Plan</span></h2>
+    <p class="lead">A simple plan for two students who also have homework.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Day</th><th>Session</th><th>Duration</th></tr></thead>
+        <tbody>
+          <tr><td>Saturday</td><td>Football match with friends</td><td>60 min</td></tr>
+          <tr><td>Sunday</td><td>Running and stretching</td><td>30 min</td></tr>
+          <tr><td>Monday</td><td>Rest and study</td><td>-</td></tr>
+          <tr><td>Tuesday</td><td>Passing and shooting drills</td><td>45 min</td></tr>
+          <tr><td>Wednesday</td><td>Strength: push-ups, squats, planks</td><td>30 min</td></tr>
+          <tr><td>Thursday</td><td>Mini-league challenge</td><td>45 min</td></tr>
+          <tr><td>Friday</td><td>Rest, watch the big match</td><td>-</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Sports meets <span>Science</span></h2>
+    <p class="lead">Ahmed and Yousef look at sport through their own favourite subjects.</p>
+    <div class="grid g3">
+      <div class="card"><div class="icon">🧬</div><h3>Biology</h3><p>Muscles repair and grow while you sleep, so enough rest is part of training.</p></div>
+      <div class="card"><div class="icon">➗</div><h3>Math</h3><p>Percentages, averages and probability explain pass accuracy and shot success.</p></div>
+      <div class="card"><div class="icon">💻</div><h3>Code</h3><p>A small program can track scores, build league tables and compare players.</p></div>
+      <div class="card"><div class="icon">💧</div><h3>Hydration</h3><p>Drink water before, during and after exercise to stay focused.</p></div>
+      <div class="card"><div class="icon">🥗</div><h3>Food</h3><p>Balanced meals with carbs, protein and vegetables give energy for training and study.</p></div>
+      <div class="card"><div class="icon">😴</div><h3>Sleep</h3><p>Teenagers usually need 8 to 10 hours. It helps both memory and muscles.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--card2)">
+  <div class="container">
+    <h2>Other sports we <span>enjoy</span></h2>
+    <div class="tags" style="margin-bottom:24px">
+      <span class="tag">⚽ Football</span><span class="tag">🏀 Basketball</span><span class="tag">🏓 Table tennis</span>
+      <span class="tag">🏊 Swimming</span><span class="tag">🏃 Running</span><span class="tag">🎮 eFootball</span>
+    </div>
+    <h2>Sports <span>FAQ</span></h2>
+    <details><summary>Who is better at football, Ahmed or Yousef?</summary><p>That is decided in the Room League. Check the table above, then ask for a rematch.</p></details>
+    <details><summary>Can we study and train in the same day?</summary><p>Yes. Short sessions of 30 to 60 minutes fit easily between school and homework.</p></details>
+    <details><summary>What do we do on match nights?</summary><p>Finish homework first, then watch together with snacks and friendly arguments.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="container">Made by Ahmed Asker &amp; Yousef El Zantaty · Room 109 · STEM 6th of October · 2026</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

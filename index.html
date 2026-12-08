@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room 109 | STEM 6th of October</title>
+  <meta name="claude:search" content="A student-room website for Room 109 at STEM 6th of October school, with two roommates. It has a home page with room info, rules, a daily schedule and a countdown, plus Members and Sports pages. Dark sports-themed design with green accents, like a team or club homepage.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a class="logo" href="index.html">Room <b>109</b></a>
+    <ul>
+      <li><a class="active" href="index.html">Home</a></li>
+      <li><a href="members.html">Members</a></li>
+      <li><a href="sports.html">Sports</a></li>
+      <li><button id="theme-btn" title="Dark / light mode">☀️</button></li>
+    </ul>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="container">
+    <span class="badge">STEM 6th of October</span>
+    <h1>Welcome to <em>Room 109</em></h1>
+    <p>Two roommates, one room, lots of ideas. Code and math on one side, biology on the other, and football always on in the background.</p>
+    <a class="btn" href="members.html">Meet the Members</a>
+    <a class="btn ghost" href="sports.html">Go to Sports</a>
+    <p style="margin-top:18px;font-size:.95rem">📅 <span id="clock">Loading time...</span></p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <h2>Room <span>Stats</span></h2>
+    <p class="lead">A quick look at Room 109 in numbers.</p>
+    <div class="grid g4">
+      <div class="card stat"><div class="num">2</div><div class="label">Roommates</div></div>
+      <div class="card stat"><div class="num">16 &amp; 17</div><div class="label">Our ages</div></div>
+      <div class="card stat"><div class="num">3</div><div class="label">Big passions: science, tech, sports</div></div>
+      <div class="card stat"><div class="num" id="countdown">--</div><div class="label">Days until 2027</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--card2)">
+  <div class="container">
+    <h2>What Room 109 is <span>about</span></h2>
+    <p class="lead">We are students at STEM 6th of October, a school built for science, technology, engineering and math. Our room is where we study, build things and relax.</p>
+    <div class="grid g3">
+      <div class="card"><div class="icon">💻</div><h3>Tech &amp; Math</h3><p>Programming, problem solving and math challenges. Ahmed leads this corner.</p></div>
+      <div class="card"><div class="icon">🧬</div><h3>Biology</h3><p>Cells, genes and the human body. Yousef keeps this side curious.</p></div>
+      <div class="card"><div class="icon">⚽</div><h3>Football &amp; Sports</h3><p>Match nights, debates about tactics and training plans for both of us.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Daily <span>Schedule</span></h2>
+    <p class="lead">A sample day in the room. Edit the times to match your real timetable.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Time</th><th>Activity</th><th>Who</th></tr></thead>
+        <tbody>
+          <tr><td>07:00</td><td>Wake up and get ready for school</td><td>Both</td></tr>
+          <tr><td>08:00 - 15:00</td><td>Classes at STEM</td><td>Both</td></tr>
+          <tr><td>16:00</td><td>Football or sport session</td><td>Both</td></tr>
+          <tr><td>18:00</td><td>Homework and study time</td><td>Both</td></tr>
+          <tr><td>20:00</td><td>Coding project / biology reading</td><td>Ahmed / Yousef</td></tr>
+          <tr><td>22:00</td><td>Match highlights and chill</td><td>Both</td></tr>
+          <tr><td>23:00</td><td>Lights out</td><td>Both</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--card2)">
+  <div class="container">
+    <h2>Room 109 <span>Rules</span></h2>
+    <p class="lead">Click a rule to open it.</p>
+    <details open><summary>1. Keep it clean</summary><p>Desk, bed and floor stay tidy. A clean room means a clear mind.</p></details>
+    <details><summary>2. Study first, play after</summary><p>Homework and revision come before games and highlights.</p></details>
+    <details><summary>3. Respect quiet hours</summary><p>When one of us is studying or sleeping, the other keeps the volume low.</p></details>
+    <details><summary>4. Share the snacks</summary><p>If you open a snack, offer half. Fair play applies off the pitch too.</p></details>
+    <details><summary>5. Football arguments are allowed</summary><p>Debates about teams and players are welcome, but they end with a handshake.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Our <span>Motto</span></h2>
+    <div class="quote">
+      <span id="quote-text">Train hard, study harder.</span>
+      <small>Room 109 motto of the day</small>
+    </div>
+    <p style="margin-top:16px"><button class="btn" id="quote-btn">New motto</button></p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">Made by Ahmed Asker &amp; Yousef El Zantaty · Room 109 · STEM 6th of October · 2026</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

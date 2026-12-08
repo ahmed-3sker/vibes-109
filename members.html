@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Members | Room 109</title>
+  <meta name="claude:search" content="Members page of the Room 109 student website with profile cards for Ahmed Asker (computer science and math) and Yousef El Zantaty (biology). Includes skill bars, interest tags, a side-by-side comparison table and a goals timeline. Dark team-profile style.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a class="logo" href="index.html">Room <b>109</b></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="members.html">Members</a></li>
+      <li><a href="sports.html">Sports</a></li>
+      <li><button id="theme-btn" title="Dark / light mode">☀️</button></li>
+    </ul>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="badge">The Squad</span>
+    <h1>Meet the <span style="color:var(--green)">Members</span></h1>
+    <p class="lead">Two students, two different brains, one room.</p>
+  </div>
+</div>
+
+<section style="padding-top:10px">
+  <div class="container grid g2">
+
+    <article class="card profile">
+      <div class="avatar">A</div>
+      <h3>Ahmed Asker</h3>
+      <div class="role">Age 16 · The Coder &amp; Mathematician</div>
+      <p>Ahmed is the computer science and math nerd of the room. He enjoys solving puzzles, building small programs and finding patterns in numbers.</p>
+      <div class="tags">
+        <span class="tag">💻 Programming</span>
+        <span class="tag">➗ Math</span>
+        <span class="tag">🌐 Web design</span>
+        <span class="tag">⚽ Football</span>
+      </div>
+      <h4 style="margin-top:12px">Skills (edit these!)</h4>
+      <div class="skill"><div class="top"><span>Programming</span><span>90%</span></div><div class="bar"><i style="width:90%"></i></div></div>
+      <div class="skill"><div class="top"><span>Math</span><span>92%</span></div><div class="bar"><i style="width:92%"></i></div></div>
+      <div class="skill"><div class="top"><span>Biology</span><span>55%</span></div><div class="bar"><i style="width:55%"></i></div></div>
+      <div class="skill"><div class="top"><span>Football</span><span>75%</span></div><div class="bar"><i style="width:75%"></i></div></div>
+    </article>
+
+    <article class="card profile">
+      <div class="avatar bio">Y</div>
+      <h3>Yousef El Zantaty</h3>
+      <div class="role">Age 17 · The Biologist</div>
+      <p>Yousef cares most about biology. He is curious about how living things work, from tiny cells to the human body, and loves connecting science to sports performance.</p>
+      <div class="tags">
+        <span class="tag">🧬 Biology</span>
+        <span class="tag">🔬 Lab work</span>
+        <span class="tag">🏃 Fitness</span>
+        <span class="tag">⚽ Football</span>
+      </div>
+      <h4 style="margin-top:12px">Skills (edit these!)</h4>
+      <div class="skill"><div class="top"><span>Biology</span><span>93%</span></div><div class="bar"><i style="width:93%"></i></div></div>
+      <div class="skill"><div class="top"><span>Chemistry</span><span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
+      <div class="skill"><div class="top"><span>Programming</span><span>50%</span></div><div class="bar"><i style="width:50%"></i></div></div>
+      <div class="skill"><div class="top"><span>Football</span><span>78%</span></div><div class="bar"><i style="width:78%"></i></div></div>
+    </article>
+
+  </div>
+</section>
+
+<section style="background:var(--card2)">
+  <div class="container">
+    <h2>Head to <span>Head</span></h2>
+    <p class="lead">Like a match preview, but for roommates.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Category</th><th>Ahmed</th><th>Yousef</th></tr></thead>
+        <tbody>
+          <tr><td>Full name</td><td>Ahmed Asker</td><td>Yousef El Zantaty</td></tr>
+          <tr><td>Age</td><td>16</td><td>17</td></tr>
+          <tr><td>School</td><td>STEM 6th of October</td><td>STEM 6th of October</td></tr>
+          <tr><td>Favourite subject</td><td>Computer Science &amp; Math</td><td>Biology</td></tr>
+          <tr><td>Superpower</td><td>Debugging anything</td><td>Remembering every biology term</td></tr>
+          <tr><td>Future dream</td><td>Software engineer</td><td>Doctor or biotech researcher</td></tr>
+          <tr><td>Shared love</td><td colspan="2">⚽ Football and sports</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:10px;font-size:.85rem">The skills and dreams above are sample content. Change them to the real ones in the HTML file.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Our <span>Goals</span></h2>
+    <p class="lead">Where we want to be.</p>
+    <div class="timeline">
+      <div class="item"><b>This term</b><br>Finish every project on time and keep our grades high.</div>
+      <div class="item"><b>This year</b><br>Build a real project together: a health-and-fitness tracker that mixes code (Ahmed) and biology (Yousef).</div>
+      <div class="item"><b>Next year</b><br>Prepare for university and pick our paths.</div>
+      <div class="item"><b>Always</b><br>Never miss a big match night.</div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--card2)">
+  <div class="container">
+    <h2>Teamwork <span>Idea</span></h2>
+    <div class="grid g3">
+      <div class="card"><div class="icon">📊</div><h3>Sports data</h3><p>Ahmed can write code that analyses match statistics.</p></div>
+      <div class="card"><div class="icon">❤️</div><h3>Body science</h3><p>Yousef explains how the heart, muscles and sleep affect performance.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Together</h3><p>Data plus biology equals smarter training for the whole room.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">Made by Ahmed Asker &amp; Yousef El Zantaty · Room 109 · STEM 6th of October · 2026</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
