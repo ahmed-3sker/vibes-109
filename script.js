@@ -1,19 +1,26 @@
 // ===== Room 109 - tiny JavaScript (all optional) =====
 
 // 1) Dark / light mode toggle (remembers your choice)
+
 var btn = document.getElementById("theme-btn");
 try {
-  if (localStorage.getItem("room109-theme") === "light") document.body.classList.add("light");
-} catch (e) {}
+  var savedTheme = localStorage.getItem("room109-theme");
+  if (savedTheme === "light") document.body.classList.add("light");
+  else document.body.classList.add("dark");
+} catch (e) {
+  document.body.classList.add("dark");
+}
 function updateIcon() {
   if (btn) btn.textContent = document.body.classList.contains("light") ? "🌙" : "☀️";
 }
 updateIcon();
 if (btn) {
   btn.addEventListener("click", function () {
-    document.body.classList.toggle("light");
+    var isLight = document.body.classList.contains("light");
+    document.body.classList.remove("light", "dark");
+    document.body.classList.add(isLight ? "dark" : "light");
     try {
-      localStorage.setItem("room109-theme", document.body.classList.contains("light") ? "light" : "dark");
+      localStorage.setItem("room109-theme", isLight ? "dark" : "light");
     } catch (e) {}
     updateIcon();
   });
