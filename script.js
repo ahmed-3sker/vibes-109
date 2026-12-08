@@ -41,7 +41,7 @@ setInterval(tick, 30000);
 // 3) Countdown to New Year 2027
 var cd = document.getElementById("countdown");
 if (cd) {
-  var diff = new Date("2027-01-01T00:00:00") - new Date();
+  var diff = new Date("2027-05-16T00:00:00") - new Date();
   cd.textContent = Math.max(0, Math.ceil(diff / 86400000));
 }
 
